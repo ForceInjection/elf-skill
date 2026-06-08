@@ -1,0 +1,10 @@
+# 下载的参考仓库（调研素材，不纳入技能本身）
+/references/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+.claude/
